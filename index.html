@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      background-color: rgb(175, 244, 221);
+      justify-content: center;
+      align-items: center;
+      display:flex;
+      height:100vh;
+      margin:0;
+    }
+    .title{
+      font-size: 30px;
+      text-align: center;
+    }
+    .container{
+      display:flex;
+      background-color: rgb(85, 85, 249);
+      width:450px;
+      height:20vh;
+      text-align: center;
+      border-radius: 20px;
+      color:white;
+    }
+    .box{
+     margin:15px;
+     text-align: center;
+     padding:8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="main">
+    <div class="title"><b>Digital Clock</b></div>
+    <div class="container">
+      <div class="box">
+        <h1 id="hours">00</h1>
+        <span>HOURS</span>
+      </div>
+      <div class="box">
+        <h1 id="mins">00</h1>
+        <span>MINUTES</span>
+      </div>
+      <div class="box">
+        <h1 id="sec" >00</h1>
+        <span>SECONDS</span>
+      </div>
+      <div class="box">
+        <h1 id="ampm">PM</h1>
+        <span>MODE</span>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
